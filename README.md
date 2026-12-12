@@ -1,4 +1,4 @@
-# Hitstream
+# HitStream
 
 A lightweight, always-on-top **Keys Per Second (KPS)** overlay for Windows built with C# and WPF (.NET 6), designed for mania-style rhythm games (`1K`–`10K`).
 
@@ -21,7 +21,7 @@ A lightweight, always-on-top **Keys Per Second (KPS)** overlay for Windows built
 ## Quick Start
 
 ### Option 1: Run the Prebuilt Executable
-1. Download or run [`publish/Hitstream.exe`](publish/Hitstream.exe) (requires [.NET 6 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) on Windows).
+1. Download or run [`publish/HitStream.exe`](publish/HitStream.exe) (requires [.NET 6 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) on Windows).
 2. Right-click the overlay (or the system tray icon) and open **Settings...** to customize key count, keybinds, scale, waterfall, theme, and Discord RPC.
 3. Click any key tile while unlocked to rebind it directly (`Esc` cancels).
 
@@ -51,7 +51,7 @@ Windows only composites desktop overlays over **Borderless Windowed** or **Windo
 
 1. Create an application at the [Discord Developer Portal](https://discord.com/developers/applications) and copy its **Application ID**.
 2. *(Optional)* Upload a square icon under **Rich Presence → Art Assets** and note its asset name.
-3. Open **Hitstream → Settings... → DISCORD RICH PRESENCE**, paste your **Client ID** (and optional **Icon Key**), and check **Enable Discord RPC** while the Discord desktop app is running.
+3. Open **HitStream → Settings... → DISCORD RICH PRESENCE**, paste your **Client ID** (and optional **Icon Key**), and check **Enable Discord RPC** while the Discord desktop app is running.
 
 ---
 

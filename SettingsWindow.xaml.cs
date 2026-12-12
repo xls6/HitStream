@@ -4,7 +4,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using Button = System.Windows.Controls.Button;
 
-namespace Hitstream;
+namespace HitStream;
 
 public partial class SettingsWindow : Window
 {

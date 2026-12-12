@@ -4,7 +4,7 @@ using System.IO.Pipes;
 using System.Text;
 using System.Text.Json;
 
-namespace Hitstream;
+namespace HitStream;
 
 public sealed class DiscordRpcClient : IDisposable
 {
@@ -70,7 +70,7 @@ public sealed class DiscordRpcClient : IDisposable
                 activity["assets"] = new
                 {
                     large_image = asset,
-                    large_text = $"Hitstream • All-Time Peak: {allTimePeak} KPS"
+                    large_text = $"HitStream • All-Time Peak: {allTimePeak} KPS"
                 };
             }
 

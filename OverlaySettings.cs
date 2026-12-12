@@ -1,7 +1,7 @@
 using System.IO;
 using System.Text.Json;
 
-namespace Hitstream;
+namespace HitStream;
 
 public sealed class GridCellPos
 {

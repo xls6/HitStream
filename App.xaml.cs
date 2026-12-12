@@ -1,6 +1,6 @@
 using System.Windows;
 
-namespace Hitstream;
+namespace HitStream;
 
 public partial class App : System.Windows.Application
 {

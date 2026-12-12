@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace Hitstream;
+namespace HitStream;
 
 internal static class NativeMethods
 {

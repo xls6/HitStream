@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace Hitstream;
+namespace HitStream;
 
 public sealed class KpsTracker
 {

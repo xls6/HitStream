@@ -6,7 +6,7 @@ using System.Windows.Input;
 using System.Windows.Interop;
 using System.Windows.Media;
 using System.Windows.Threading;
-using static Hitstream.NativeMethods;
+using static HitStream.NativeMethods;
 using Brushes = System.Windows.Media.Brushes;
 using Color = System.Windows.Media.Color;
 using ColorConverter = System.Windows.Media.ColorConverter;
@@ -17,7 +17,7 @@ using HorizontalAlignment = System.Windows.HorizontalAlignment;
 using Panel = System.Windows.Controls.Panel;
 using Point = System.Windows.Point;
 
-namespace Hitstream;
+namespace HitStream;
 
 public partial class MainWindow : Window
 {
@@ -600,7 +600,7 @@ public partial class MainWindow : Window
         })
         {
             IsBackground = true,
-            Name = "HitstreamRenderPacer"
+            Name = "HitStreamRenderPacer"
         };
         _renderThread.Start();
     }
@@ -909,7 +909,7 @@ public partial class MainWindow : Window
         _trayIcon = new Forms.NotifyIcon
         {
             Icon = SystemIcons.Application,
-            Text = "Hitstream Overlay",
+            Text = "HitStream Overlay",
             Visible = true,
             ContextMenuStrip = trayMenu
         };

@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using System.Runtime.InteropServices;
-using static Hitstream.NativeMethods;
+using static HitStream.NativeMethods;
 
-namespace Hitstream;
+namespace HitStream;
 
 public sealed class GlobalKeyboardHook : IDisposable
 {
