@@ -1,7 +1,7 @@
 using System.IO;
 using System.Text.Json;
 
-namespace ManiaKPS;
+namespace Hitstream;
 
 public sealed class GridCellPos
 {

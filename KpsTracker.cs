@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace ManiaKPS;
+namespace Hitstream;
 
 public sealed class KpsTracker
 {

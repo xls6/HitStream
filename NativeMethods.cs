@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace ManiaKPS;
+namespace Hitstream;
 
 internal static class NativeMethods
 {

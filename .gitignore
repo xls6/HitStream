@@ -8,4 +8,4 @@ obj/
 # Personal config & runtime files
 settings.json
 publish/*
-!publish/ManiaKPS.exe
+!publish/Hitstream.exe

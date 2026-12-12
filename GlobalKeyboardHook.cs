@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using System.Runtime.InteropServices;
-using static ManiaKPS.NativeMethods;
+using static Hitstream.NativeMethods;
 
-namespace ManiaKPS;
+namespace Hitstream;
 
 public sealed class GlobalKeyboardHook : IDisposable
 {

@@ -4,7 +4,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using Button = System.Windows.Controls.Button;
 
-namespace ManiaKPS;
+namespace Hitstream;
 
 public partial class SettingsWindow : Window
 {

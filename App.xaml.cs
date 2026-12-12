@@ -1,6 +1,6 @@
 using System.Windows;
 
-namespace ManiaKPS;
+namespace Hitstream;
 
 public partial class App : System.Windows.Application
 {

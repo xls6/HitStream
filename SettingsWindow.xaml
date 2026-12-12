@@ -1,7 +1,7 @@
-<Window x:Class="ManiaKPS.SettingsWindow"
+<Window x:Class="Hitstream.SettingsWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Mania KPS Settings"
+        Title="Hitstream Settings"
         WindowStyle="None"
         AllowsTransparency="True"
         Background="Transparent"
@@ -174,7 +174,7 @@
 
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                     <TextBlock x:Name="SettingsTitleAccent"
-                               Text="MANIA KPS"
+                               Text="HITSTREAM"
                                FontFamily="Segoe UI"
                                FontSize="13"
                                FontWeight="Bold"
