@@ -1,0 +1,95 @@
+<Window x:Class="ManiaKPS.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mania KPS"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight"
+        UseLayoutRounding="True"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        MouseLeftButtonUp="Window_MouseLeftButtonUp">
+
+    <StackPanel x:Name="OuterContainer">
+        <StackPanel.LayoutTransform>
+            <ScaleTransform x:Name="UiScaleTransform" ScaleX="1" ScaleY="1" />
+        </StackPanel.LayoutTransform>
+
+        <Canvas x:Name="WaterfallCanvas"
+                Background="Transparent"
+                ClipToBounds="True"
+                HorizontalAlignment="Center"
+                Margin="8,0,8,4"
+                Visibility="Collapsed">
+            <Canvas.OpacityMask>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#00000000" Offset="0.0" />
+                    <GradientStop Color="#FF000000" Offset="0.28" />
+                    <GradientStop Color="#FF000000" Offset="1.0" />
+                </LinearGradientBrush>
+            </Canvas.OpacityMask>
+        </Canvas>
+
+        <Border x:Name="RootBorder"
+                CornerRadius="10"
+                Background="#DE11141B"
+                BorderBrush="#38FFFFFF"
+                BorderThickness="1"
+                Padding="7">
+            <StackPanel>
+                <Grid x:Name="EditHeader"
+                      Visibility="Collapsed"
+                      Margin="2,0,2,6">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="EditGridTitle"
+                               Text="EDIT GRID"
+                               FontFamily="Segoe UI"
+                               FontSize="9.5"
+                               FontWeight="Bold"
+                               Foreground="#38BDF8"
+                               VerticalAlignment="Center"
+                               Margin="2,0,8,0" />
+                    <Border x:Name="EditDoneBtn"
+                            Grid.Column="1"
+                            Background="#0EA5E9"
+                            CornerRadius="4"
+                            Padding="7,2"
+                            Cursor="Hand"
+                            MouseLeftButtonDown="EditDone_MouseDown">
+                        <TextBlock Text="Done"
+                                   FontFamily="Segoe UI"
+                                   FontSize="9.5"
+                                   FontWeight="SemiBold"
+                                   Foreground="#FFFFFF" />
+                    </Border>
+                </Grid>
+
+                <Grid x:Name="LayoutGrid"
+                      HorizontalAlignment="Center" />
+            </StackPanel>
+        </Border>
+
+        <Border x:Name="DebugFpsBadge"
+                Visibility="Collapsed"
+                Background="#CC0B0E14"
+                BorderBrush="#30FFFFFF"
+                BorderThickness="1"
+                CornerRadius="5"
+                Padding="6,2"
+                HorizontalAlignment="Left"
+                Margin="2,4,0,0">
+            <TextBlock x:Name="DebugFpsText"
+                       Text="0 FPS"
+                       FontFamily="Segoe UI"
+                       FontSize="9.5"
+                       FontWeight="SemiBold"
+                       Foreground="#38BDF8" />
+        </Border>
+    </StackPanel>
+</Window>

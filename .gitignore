@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Personal config & runtime files
+settings.json
+publish/*
+!publish/ManiaKPS.exe
