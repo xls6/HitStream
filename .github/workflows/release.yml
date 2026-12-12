@@ -14,16 +14,48 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Extract version and changelog notes
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $ver = $tag.TrimStart('v')
+          "VERSION=$ver" | Out-File -FilePath $env:GITHUB_ENV -Append
+
+          $notes = ""
+          if (Test-Path "CHANGELOG.md") {
+            $lines = Get-Content "CHANGELOG.md"
+            $capturing = $false
+            $buf = @()
+            foreach ($line in $lines) {
+              if ($line -match "^##\s+$([regex]::Escape($tag))\s*$") {
+                $capturing = $true
+                continue
+              }
+              if ($capturing -and $line -match "^##\s+") {
+                break
+              }
+              if ($capturing) {
+                $buf += $line
+              }
+            }
+            $notes = ($buf -join "`n").Trim()
+          }
+          if ([string]::IsNullOrWhiteSpace($notes)) {
+            $notes = "Release $tag"
+          }
+          Set-Content -Path "release_notes.md" -Value $notes -Encoding UTF8
+
       - name: Setup .NET 6
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '6.0.x'
 
       - name: Publish HitStream
-        run: dotnet publish HitStream.csproj -c Release -r win-x64 --no-self-contained -p:PublishSingleFile=true -o release-out
+        run: dotnet publish HitStream.csproj -c Release -r win-x64 --no-self-contained -p:PublishSingleFile=true -p:Version=${{ env.VERSION }} -o release-out
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: release-out/HitStream.exe
+          body_path: release_notes.md
           generate_release_notes: true
