@@ -55,10 +55,9 @@ Windows only composites desktop overlays over **Borderless Windowed** or **Windo
 
 ---
 
-## Branches
+## Releases
 
-- `main` — Stable release builds and tested code.
-- `dev` — Active development branch.
+All development happens on `main`, with versioned releases tagged as `v*` (e.g., `v1.0.0`) on [GitHub Releases](https://github.com/xls6/HitStream/releases).
 
 ---
 
